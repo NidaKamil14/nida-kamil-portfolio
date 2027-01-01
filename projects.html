@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Nida Kamil’s web, AI, full-stack, and team projects.">
+  <meta name="theme-color" content="#f4e9e3">
+  <title>Projects | Nida Kamil</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="contact.js" defer></script>
+  <script src="bambi.js" defer></script>
+  <script src="projects.js" defer></script>
+  <script src="sky-decorations.js" data-butterflies defer></script>
+</head>
+<body class="work-page">
+  <div class="world-backdrop" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="collection.html#graphic-works">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="work-main" id="main" tabindex="-1">
+    <div class="work-opening">
+      <div>
+        <h1>My Projects</h1>
+        <p>A collection of my work across different areas of technology</p>
+      </div>
+      <section class="philosophy" aria-labelledby="philosophy-title">
+        <h2 class="eyebrow" id="philosophy-title">Creative Philosophy</h2>
+        <blockquote>If I'm building it, I'm making it beautiful.</blockquote>
+        <p>A little creativity goes a long way.</p>
+      </section>
+    </div>
+
+    <div class="work-filters" role="group" aria-label="Filter projects" hidden>
+      <button type="button" data-work-filter="all" aria-pressed="true" aria-controls="work-list">All</button>
+      <button type="button" data-work-filter="web" aria-pressed="false" aria-controls="work-list">Web Development</button>
+      <button type="button" data-work-filter="full-stack" aria-pressed="false" aria-controls="work-list">Full-Stack</button>
+      <button type="button" data-work-filter="ai" aria-pressed="false" aria-controls="work-list">AI &amp; ML</button>
+      <div class="work-filter-end">
+        <button type="button" data-work-filter="other" aria-pressed="false" aria-controls="work-list">Other Projects</button>
+        <button class="work-chameleon-button" type="button" aria-label="Help the chameleon catch a fly">
+          <span class="work-filter-chameleon" aria-hidden="true">
+            <img src="images/filter-chameleon.png" width="1152" height="2048" alt="">
+          </span>
+          <span class="work-chameleon-tongue" aria-hidden="true"></span>
+          <span class="work-chameleon-fly" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="work-list" id="work-list">
+      <article class="work-feature work-herbuddy" id="herbuddy" aria-labelledby="herbuddy-title" data-work-categories="full-stack ai">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/herbuddy-room.jpg" width="1440" height="840" alt="Mimi in HerBuddy’s interactive 3D bedroom at night">
+            </div>
+            <div class="work-flip-note" id="herbuddy-reflection">
+              <p>Experimenting with 2D and 3D environments introduced me to a whole new creative side of development and sparked my interest in game development.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="herbuddy-reflection" aria-label="Behind the Build for HerBuddy" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="herbuddy-title">HerBuddy</h2>
+          <p>A personal AI companion web app featuring Mimi, bringing AI-powered conversations together with a cozy, interactive 3D space.</p>
+          <ul class="work-highlights">
+            <li>AI-powered conversations with Mimi</li>
+            <li>Secure user authentication and personalized memory</li>
+            <li>An interactive, customizable virtual room</li>
+          </ul>
+          <h3 class="work-stack-title" id="herbuddy-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="herbuddy-stack">
+            <li>React</li><li>TypeScript</li><li>Vite</li><li>Gemini API</li><li>SQLite</li>
+          </ul>
+          <a class="text-link" href="https://github.com/NidaKamil14/HerBuddy" aria-label="View HerBuddy on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="work-feature work-hacktrack" id="hacktrack" aria-labelledby="hacktrack-title" data-work-categories="full-stack">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/hacktrack.jpg" width="1152" height="760" alt="HackTrack's dark landing page with event browsing and platform statistics" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="hacktrack-reflection">
+              <p>Managing multiple dashboards and interconnected workflows taught me the importance of thorough testing, finding bugs and fixing issues without breaking existing features.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="hacktrack-reflection" aria-label="Behind the Build for HackTrack" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <p class="work-team-badge">Team Project</p>
+          <h2 id="hacktrack-title">HackTrack</h2>
+          <p>A college mini-project for managing hackathons, from registration and team formation to project submissions and judging.</p>
+          <ul class="work-highlights">
+            <li>Role-based access for students, team leaders, mentors, judges, screening committee members, organizers and admins</li>
+            <li>Workflows for managing hackathons, teams, announcements and project submissions</li>
+            <li>Complete SDLC documentation, including SRS and system design diagrams</li>
+          </ul>
+          <h3 class="work-stack-title" id="hacktrack-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="hacktrack-stack">
+            <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Express.js</li><li>MySQL</li>
+          </ul>
+          <a class="text-link" href="https://github.com/NidaKamil14/HackTrack" aria-label="View HackTrack on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="work-feature work-vistalk" id="vistalk" aria-labelledby="vistalk-title" data-work-categories="web ai">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/vistalk.jpg" width="637" height="640" alt="Illustrated hand gestures from the VisTalk sign-up screen" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="vistalk-reflection">
+              <p>Working with image datasets taught me how challenging model training can be, especially when collecting and distinguishing between visually similar hand signs.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="vistalk-reflection" aria-label="Behind the Build for VisTalk" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="vistalk-title">VisTalk</h2>
+          <p>An Indian Sign Language learning app featuring an interactive learning experience for alphabets and numbers. Learners can explore individual signs through dedicated lessons.</p>
+          <ul class="work-highlights">
+            <li>Learn ISL alphabets and numbers</li>
+            <li>Browse and explore individual signs through lessons</li>
+            <li><strong>Future scope:</strong> Commonly used phrases and complete sentences</li>
+          </ul>
+          <h3 class="work-stack-title" id="vistalk-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="vistalk-stack">
+            <li>React</li><li>Vite</li><li>Tailwind CSS</li>
+          </ul>
+          <a class="text-link" href="https://github.com/NidaKamil14/VisTalk" aria-label="View VisTalk on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="work-feature work-feature-reverse" id="taskflow" aria-labelledby="taskflow-title" data-work-categories="web">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/taskflow-desktop.jpg" width="1440" height="875" alt="TaskFlow’s journal-style task list showing progress, saved tasks, and the All, Active and Done filters" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="taskflow-reflection">
+              <p>This project helped me explore different UI directions and understand how layouts, typography and visual consistency can shape the overall user experience.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="taskflow-reflection" aria-label="Behind the Build for TaskFlow" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="taskflow-title">TaskFlow</h2>
+          <p>A simple task management app designed to help users organize their day, track tasks, and stay on top of what needs to get done.</p>
+          <ul class="work-highlights">
+            <li>Add, edit, delete and manage tasks</li>
+            <li>Filter tasks by All, Active and Done</li>
+            <li>Save tasks using localStorage</li>
+          </ul>
+          <h3 class="work-stack-title" id="taskflow-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="taskflow-stack">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/workora-task-3-taskflow" aria-label="View TaskFlow on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://nidakamil14.github.io/workora-task-3-taskflow/" aria-label="Open the TaskFlow live demo">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature" id="shopnavigator" aria-labelledby="shopnavigator-title" data-work-categories="web">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/shopnavigator.jpg" width="1440" height="831" alt="ShopNavigator’s ground-floor mall map with a highlighted route and an algorithm comparison panel" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="shopnavigator-reflection">
+              <p>I had a clear vision of how I wanted users to explore nearby shops, and building around that idea taught me how much thoughtful layout decisions can improve usability.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="shopnavigator-reflection" aria-label="Behind the Build for ShopNavigator" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="shopnavigator-title">ShopNavigator</h2>
+          <p>An interactive mall navigation system that finds the shortest routes across four floors, using graph algorithms and customizable navigation preferences.</p>
+          <ul class="work-highlights">
+            <li>Multi-floor navigation with interactive route visualization</li>
+            <li>Compare Dijkstra's and Bellman–Ford algorithms</li>
+            <li>Accessibility options and crowd avoidance</li>
+          </ul>
+          <h3 class="work-stack-title" id="shopnavigator-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="shopnavigator-stack">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>SVG</li><li>Algorithms</li>
+          </ul>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/ShopNavigator" aria-label="View ShopNavigator on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://shop-navigator.vercel.app" aria-label="Open the ShopNavigator live demo">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature work-feature-reverse" id="weatherly" aria-labelledby="weatherly-title" data-work-categories="web">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/weatherly.jpg" width="1440" height="815" alt="Weatherly showing Mumbai’s current weather and five-day forecast over a forest backdrop" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="weatherly-reflection">
+              <p>Experimenting with visual styles helped me discover my preference for cozy aesthetics, thoughtful layouts and interfaces that feel as good as they look.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="weatherly-reflection" aria-label="Behind the Build for Weatherly" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="weatherly-title">Weatherly</h2>
+          <p>A real-time weather application that provides current weather conditions and a 5-day forecast for cities worldwide, wrapped in a clean glassmorphism interface.</p>
+          <ul class="work-highlights">
+            <li>Search weather by city with real-time updates</li>
+            <li>View detailed weather insights, including humidity, wind speed and visibility</li>
+            <li>Explore a 5-day weather forecast</li>
+          </ul>
+          <h3 class="work-stack-title" id="weatherly-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="weatherly-stack">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>OpenWeather API</li>
+          </ul>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/Weatherly" aria-label="View Weatherly on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://weatherly-olive.vercel.app" aria-label="Open the Weatherly live demo">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="work-feature work-team-pair" data-work-categories="other">
+        <article class="work-detail" id="creatorproof" aria-labelledby="creatorproof-title">
+          <p class="work-team-badge">Team Project</p>
+          <h2 id="creatorproof-title">CreatorProof</h2>
+          <div class="work-reflection-only work-flip">
+            <div class="work-flip-turn">
+              <div class="work-flip-front">
+                <span aria-hidden="true">✦</span>
+              </div>
+              <div class="work-flip-note" id="creatorproof-reflection">
+                <p>This project taught me the importance of documentation, structured report writing and presenting technical work clearly through reports and presentations.</p>
+              </div>
+            </div>
+            <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="creatorproof-reflection" aria-label="Behind the Build for CreatorProof" hidden>
+              <span>Behind the Build</span>
+            </button>
+          </div>
+          <p>A platform designed to help digital creators establish ownership and verify the authenticity of their work using blockchain technology, with both a web and mobile application.</p>
+          <ul class="work-highlights">
+            <li>Blockchain-based content verification and ownership records</li>
+            <li>Web and mobile experiences for digital creators</li>
+            <li>Secure data management and media handling</li>
+            <li>Integration with Polygon for blockchain functionality</li>
+          </ul>
+          <h3 class="work-stack-title" id="creatorproof-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="creatorproof-stack">
+            <li>Flutter</li><li>Firebase</li><li>Firestore</li><li>Cloudinary</li><li>REST APIs</li><li>Web3dart</li><li>Polygon</li><li>SHA-256</li>
+          </ul>
+        </article>
+        <article class="work-detail" id="learnify" aria-labelledby="learnify-title">
+          <p class="work-team-badge">Team Project</p>
+          <h2 id="learnify-title">Learnify</h2>
+          <div class="work-reflection-only work-flip">
+            <div class="work-flip-turn">
+              <div class="work-flip-front">
+                <span aria-hidden="true">✦</span>
+              </div>
+              <div class="work-flip-note" id="learnify-reflection">
+                <p>Working with databases and SQL helped me better understand how data is structured, queried and managed behind applications.</p>
+              </div>
+            </div>
+            <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="learnify-reflection" aria-label="Behind the Build for Learnify" hidden>
+              <span>Behind the Build</span>
+            </button>
+          </div>
+          <p>A database-driven E-Learning Course Management System built using MySQL to manage students, instructors, courses, enrollments, payments and assignments.</p>
+          <ul class="work-highlights">
+            <li>Role-based management for students, instructors and admins</li>
+            <li>Course enrollment, payment tracking and discount offers</li>
+            <li>Assignment submissions, student feedback and course ratings</li>
+            <li>SQL queries for data retrieval, analysis and reporting</li>
+          </ul>
+          <h3 class="work-stack-title" id="learnify-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="learnify-stack">
+            <li>MySQL</li><li>MySQL Workbench</li>
+          </ul>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/elearning-course-management-mysql-project" aria-label="View Learnify on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <article class="work-feature" id="road-hazard" aria-labelledby="road-hazard-title" data-work-categories="full-stack ai">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/road-hazard.jpg" width="1440" height="956" alt="Road Hazard Intelligence System’s image upload screen listing the four types of road hazards it detects" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="road-hazard-reflection">
+              <p>Working with YOLO and image datasets introduced me to the challenges of model training, experimenting with multiple epochs and improving accuracy. Managing inconsistent dataset sizes and achieving reliable results was one of our biggest challenges.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="road-hazard-reflection" aria-label="Behind the Build for Road Hazard Intelligence System" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <p class="work-team-badge">Team Project</p>
+          <h2 id="road-hazard-title">Road Hazard Intelligence System</h2>
+          <p>An AI-powered road safety platform that detects road hazards using computer vision, analyzes their severity, and recommends safer routes by considering nearby hazards.</p>
+          <ul class="work-highlights">
+            <li>Detects potholes, road cracks, waterlogging and construction barriers from images</li>
+            <li>Uses AI-based severity detection and maintenance priority scoring</li>
+            <li>Interactive maps with hazard-aware route recommendations</li>
+            <li>Municipal dashboard for monitoring and managing road hazard reports</li>
+          </ul>
+          <h3 class="work-stack-title" id="road-hazard-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="road-hazard-stack">
+            <li>Python</li><li>YOLO11s</li><li>PyTorch</li><li>OpenCV</li><li>FastAPI</li><li>PostgreSQL</li><li>PostGIS</li><li>JavaScript</li><li>Leaflet.js</li><li>OSRM</li>
+          </ul>
+          <p class="work-test-note"><strong>Testing:</strong> 63/63 automated tests passed</p>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/Road_Hazard_Project" aria-label="View Road Hazard Intelligence System on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature work-feature-reverse" id="styleme" aria-labelledby="styleme-title" data-work-categories="full-stack">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/styleme.jpg" width="1440" height="829" alt="StyleMe’s pink wardrobe dashboard with clothing filters, an add-item form, and saved favorites" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="styleme-reflection">
+              <p>My first web development project! It introduced me to HTML, CSS and JavaScript and helped me understand how each plays a different role in building an interactive website.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="styleme-reflection" aria-label="Behind the Build for StyleMe" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="styleme-title">StyleMe</h2>
+          <p>My first full-stack project! A digital wardrobe planner that helps users organize their clothing, manage favorites, add styling notes and explore outfit ideas based on weather and mood.</p>
+          <ul class="work-highlights">
+            <li>Personalized wardrobe with add, edit, delete and search functionality</li>
+            <li>Save favorite clothing items and add personal styling notes</li>
+            <li>Dashboard with wardrobe statistics</li>
+            <li>Style Advisor based on weather and mood</li>
+            <li>Secure user authentication and individual wardrobe management</li>
+          </ul>
+          <h3 class="work-stack-title" id="styleme-stack">Tech Stack</h3>
+          <ul class="work-stack" aria-labelledby="styleme-stack">
+            <li>React.js</li><li>CSS</li><li>Node.js</li><li>Express.js</li><li>MySQL</li><li>JWT</li><li>bcryptjs</li>
+          </ul>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/StyleMe" aria-label="View StyleMe on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="work-feature" id="page-turner" aria-labelledby="page-turner-title" data-work-categories="web">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/page-turner.jpg" width="1440" height="827" alt="Page Turner’s book search with sorting, year filters, and a grid of Open Library results" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="page-turner-reflection">
+              <p>Working with the Open Library API taught me how to fetch, organise and display external data while handling filters, sorting and missing results.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="page-turner-reflection" aria-label="Behind the Build for Page Turner" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="page-turner-title">Page Turner</h2>
+          <p>A book discovery app powered by Open Library. Search by title, author, or subject, then sort results and narrow them by publication year.</p>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/workora-task-4-Page-turner" aria-label="View Page Turner on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://nidakamil14.github.io/workora-task-4-Page-turner/" aria-label="Open the Page Turner live demo">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-feature work-feature-reverse" id="cafe-amour" aria-labelledby="cafe-amour-title" data-work-categories="web">
+        <figure class="work-image work-flip">
+          <div class="work-flip-turn">
+            <div class="work-flip-front">
+              <img src="images/cafe-amour.jpg" width="1440" height="839" alt="Café Amour’s homepage with opening hours, a bakery counter, and a selection of pastries and coffee" loading="lazy">
+            </div>
+            <div class="work-flip-note" id="cafe-amour-reflection">
+              <p>This project helped me understand how branding, visual identity and website design come together to create a consistent experience for a business.</p>
+            </div>
+          </div>
+          <button class="work-flip-toggle" type="button" aria-expanded="false" aria-controls="cafe-amour-reflection" aria-label="Behind the Build for Café Amour" hidden>
+            <span>Behind the Build</span>
+          </button>
+        </figure>
+        <div class="work-detail">
+          <h2 id="cafe-amour-title">Café Amour</h2>
+          <p>A website for a cozy bakery café. Browse coffee and pastry favourites, explore cup plans, and find opening hours and visitor information.</p>
+          <div class="work-links">
+            <a class="text-link" href="https://github.com/NidaKamil14/workora-task-2-cafe-amour" aria-label="View Café Amour on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://nidakamil14.github.io/workora-task-2-cafe-amour/" aria-label="Open the Café Amour live demo">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="footer-content">
+      <div class="footer-intro">
+        <h2 id="footer-title">Let’s create something beautiful.</h2>
+        <p>I’m currently looking for internship opportunities in <strong>Web Development, Full-Stack Development, and Graphic Design.</strong></p>
+        <p>I enjoy bringing ideas to life through thoughtful development and creative visual design, and I’m always excited to learn, experiment and build something meaningful.</p>
+        <div class="contact-row">
+          <a id="professional-email" href="mailto:nidakamil14@gmail.com">nidakamil14@gmail.com</a>
+          <button class="copy-email" type="button" disabled>Copy Email</button>
+        </div>
+        <p class="copy-status" role="status"></p>
+      </div>
+      <ul class="footer-links">
+        <li><button class="resume-button" type="button" aria-label="Download Résumé (coming soon)" disabled>Download Résumé <span aria-hidden="true">↓</span></button></li>
+        <li><a href="https://www.linkedin.com/in/nida-kamil-800a27281/">LinkedIn</a></li>
+        <li><a href="https://github.com/NidaKamil14">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

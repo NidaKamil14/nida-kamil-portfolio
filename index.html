@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nida Kamil’s creative portfolio. Explore major projects and her interests in frontend development, graphic design and thoughtful digital experiences.">
+  <meta name="theme-color" content="#f4e9e3">
+  <title>Nida Kamil | Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="home.js" defer></script>
+  <script src="game-confetti.js" defer></script>
+  <script src="puzzle.js" defer></script>
+  <script src="contact.js" defer></script>
+  <script src="bambi.js" defer></script>
+  <script src="sky-decorations.js" defer></script>
+</head>
+<body>
+  <div class="world-backdrop" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="home">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home" aria-current="page">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="collection.html#graphic-works">Collection</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="opening" aria-labelledby="intro-title">
+      <div class="floating-lanterns" aria-hidden="true">
+        <span class="sky-lantern-body"></span>
+        <span class="sky-lantern-body"></span>
+        <span class="sky-lantern-body"></span>
+        <span class="sky-lantern-body"></span>
+        <span class="sky-lantern-body"></span>
+        <span class="sky-lantern-body"></span>
+      </div>
+      <div class="intro">
+        <p class="eyebrow">Creative portfolio</p>
+        <h1 id="intro-title"><span class="intro-title-line"><span>Hi, I’m</span></span> <span class="intro-title-line"><span>Nida Kamil</span></span><span class="title-star" aria-hidden="true">✦</span></h1>
+        <p class="role">A design-minded IT student</p>
+        <p class="intro-copy">I’m interested in frontend development and graphic design, and I enjoy bringing the two together to create thoughtful digital experiences.</p>
+        <a class="primary-link" href="projects.html">View Projects <span class="arrow" aria-hidden="true"></span></a>
+      </div>
+      <section class="opening-puzzle" id="tangled-puzzle" aria-labelledby="puzzle-title" hidden>
+        <h2 id="puzzle-title">A little Tangled puzzle</h2>
+        <p id="puzzle-instructions">Choose any two tiles to swap them.</p>
+        <div class="puzzle-controls">
+          <select id="puzzle-scene" aria-label="Scene">
+            <option value="lanterns" data-description="Rapunzel and Flynn in a boat beneath floating lanterns">Under the lanterns</option>
+            <option value="pascal" data-description="Pascal perched on Rapunzel’s shoulder">Rapunzel and Pascal</option>
+            <option value="crown" data-description="Rapunzel looking in the mirror while wearing a crown">Rapunzel’s crown</option>
+          </select>
+          <button class="puzzle-preview" type="button" aria-pressed="false">Preview</button>
+          <button class="puzzle-shuffle" type="button">Shuffle</button>
+        </div>
+        <div class="puzzle-board" role="group" aria-label="Three by three picture puzzle" aria-describedby="puzzle-instructions"></div>
+        <img class="puzzle-picture" width="1580" height="880" alt="" hidden>
+        <div class="puzzle-caption">
+          <p class="puzzle-status" role="status"></p>
+          <a class="text-link puzzle-credit" href="https://movies.disney.com/tangled/" target="_blank" rel="noopener">Disney’s Tangled gallery <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <a class="sky-lantern" href="collection.html#graphic-works" aria-label="Explore Graphic Works" title="Explore Graphic Works">
+        <span class="sky-lantern-body" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="journey">
+      <section class="chapter experience" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">Experience</h2>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <ol class="timeline">
+          <li>
+            <h3>Workora <span class="experience-status">Active</span></h3>
+            <p class="experience-role">Web Development · Virtual Internship</p>
+            <p>Currently working on practical web development tasks through a virtual internship, building websites and strengthening my skills through hands-on implementation and testing.</p>
+          </li>
+          <li>
+            <h3>PCCOE ITSA</h3>
+            <p class="experience-role">Design Team Member</p>
+            <p>Part of PCCOE ITSA's Design Team, contributing to creative work and visual designs for the student association.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="chapter projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">Major Projects</h2>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <ul class="project-grid">
+          <li>
+            <article class="project-card">
+              <div class="project-art herbuddy"><img src="images/herbuddy.jpg" width="680" height="379" loading="lazy" alt="HerBuddy’s illustrated pink bedroom interface"></div>
+              <h3>HerBuddy</h3>
+              <p>A personal AI companion.</p>
+              <a class="text-link" href="https://github.com/NidaKamil14/HerBuddy" aria-label="View HerBuddy on GitHub">View project <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-art taskflow"><img src="images/taskflow-desktop.jpg" width="1440" height="875" alt="TaskFlow’s journal-style task list showing progress, saved tasks, and the All, Active and Done filters" loading="lazy"></div>
+              <h3>TaskFlow</h3>
+              <p>A task management web app with a journal-inspired design.</p>
+              <a class="text-link" href="https://github.com/NidaKamil14/TaskFlow" aria-label="View TaskFlow on GitHub">View project <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+          <li>
+            <article class="project-card">
+              <div class="project-art vistalk"><img src="images/vistalk.jpg" width="637" height="640" loading="lazy" alt="Illustrated hand gestures from the VisTalk sign-up screen"></div>
+              <h3>VisTalk</h3>
+              <p>An app for learning Indian Sign Language.</p>
+              <a class="text-link" href="https://github.com/NidaKamil14/VisTalk" aria-label="View VisTalk on GitHub">View project <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <div class="chapter closing">
+        <img class="flynn" src="images/flynn.jpg" width="1000" height="666" alt="Flynn sits among pink roses and looks up toward Rapunzel." loading="lazy">
+        <section class="collection" id="collection" aria-labelledby="collection-title">
+          <div class="section-heading">
+            <h2 id="collection-title">Little Things I Love Creating</h2>
+            <span class="arrow" aria-hidden="true"></span>
+          </div>
+          <ul class="interest-list">
+            <li>Visual stories</li>
+            <li>Thoughtful digital experiences</li>
+            <li>Beautiful interfaces</li>
+          </ul>
+        </section>
+        <section class="explore" aria-labelledby="explore-title">
+          <h2 id="explore-title">Explore More</h2>
+          <ul>
+            <li><a class="text-link" href="projects.html">Explore Projects <span class="arrow" aria-hidden="true"></span></a></li>
+            <li><a class="text-link" href="collection.html#graphic-works">Explore My Creative Work <span class="arrow" aria-hidden="true"></span></a></li>
+            <li><a class="text-link" href="about.html">Get to Know Me <span class="arrow" aria-hidden="true"></span></a></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+
+    <div class="rapunzel-art">
+      <img src="images/rapunzel.png" width="729" height="2158" alt="Rapunzel and Pascal at a rose-covered tower, with her golden hair winding down to the ground." fetchpriority="high">
+    </div>
+  </main>
+
+  <footer class="site-footer" aria-labelledby="footer-title">
+    <div class="footer-content">
+      <div class="footer-intro">
+        <h2 id="footer-title">Let’s create something beautiful.</h2>
+        <p>I’m currently looking for internship opportunities in <strong>Web Development, Full-Stack Development, and Graphic Design.</strong></p>
+        <p>I enjoy bringing ideas to life through thoughtful development and creative visual design, and I’m always excited to learn, experiment and build something meaningful.</p>
+        <div class="contact-row">
+          <a id="professional-email" href="mailto:nidakamil14@gmail.com">nidakamil14@gmail.com</a>
+          <button class="copy-email" type="button" disabled>Copy Email</button>
+        </div>
+        <p class="copy-status" role="status"></p>
+      </div>
+      <ul class="footer-links">
+        <li><button class="resume-button" type="button" aria-label="Download Résumé (coming soon)" disabled>Download Résumé <span aria-hidden="true">↓</span></button></li>
+        <li><a href="https://www.linkedin.com/in/nida-kamil-800a27281/">LinkedIn</a></li>
+        <li><a href="https://github.com/NidaKamil14">GitHub</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
