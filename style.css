@@ -111,6 +111,20 @@ h1, h2, p { margin: 0; }
 .site-header nav a:hover,
 .site-header nav a[aria-current] { background: #d6b6b1; }
 
+.site-header .nav-resume a {
+  border: 1px solid #a5837c91;
+  white-space: nowrap;
+}
+
+@media (min-width: 48rem) {
+  .site-header .nav-resume {
+    position: absolute;
+    top: 50%;
+    inset-inline-end: 0;
+    transform: translateY(-50%);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   body > main { animation: portfolio-page-arrive 380ms ease-out; }
 
