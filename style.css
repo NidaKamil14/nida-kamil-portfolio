@@ -737,6 +737,14 @@ h1, h2, p { margin: 0; }
   font-size: 0.9rem;
 }
 
+.profile-exploring .profile-exploring-resume {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding-block: 0;
+  border-top: 1px solid #c8a592;
+}
+
 .profile-scrapbook {
   position: relative;
   isolation: isolate;
