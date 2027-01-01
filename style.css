@@ -1179,8 +1179,7 @@ h1, h2, p { margin: 0; }
 
 .profile-contact-links { align-items: flex-start; gap: 0.6rem; }
 
-.profile-contact-links a,
-.profile-contact-links button {
+.profile-contact-links a {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
@@ -1202,10 +1201,6 @@ h1, h2, p { margin: 0; }
 }
 
 .profile-contact-links a:focus-visible { outline-color: #fff5ed; }
-.profile-contact-links button:disabled { border-style: dashed; }
-
-.profile-resume { display: grid; gap: 0.24rem; }
-.profile-resume small { color: #f4d7c6; font-size: 0.72rem; }
 
 @media (max-width: 55rem) {
   .profile-bio-grid, .profile-beyond, .profile-connect { grid-template-columns: 1fr; }
@@ -1351,14 +1346,18 @@ h1, h2, p { margin: 0; }
 .copy-status { color: var(--rose); font-size: 0.88rem; }
 .copy-status:not(:empty) { margin-top: 0.45rem; }
 
-.resume-button {
-  display: inline-flex;
-  align-items: center;
+.footer-links .resume-button {
   gap: 0.7rem;
   padding-inline: 1rem;
   background: var(--rose);
   color: var(--ivory);
-  opacity: 0.84;
+  text-decoration: none;
+}
+
+.footer-links .resume-button:hover,
+.footer-links .resume-button:focus-visible {
+  background: var(--ivory);
+  color: var(--rose);
 }
 
 .resume-button span { font-size: 1.12rem; }
@@ -1369,7 +1368,7 @@ h1, h2, p { margin: 0; }
   .footer-intro > p:not(.copy-status) { font-size: 0.92rem; }
   .contact-row, .footer-links { column-gap: 0.6rem; }
   .contact-row a, .footer-links a { font-size: 0.92rem; }
-  .copy-email, .resume-button { padding-inline: 0.65rem; }
+  .copy-email, .footer-links .resume-button { padding-inline: 0.65rem; }
 }
 
 .bambi {
