@@ -4,7 +4,7 @@ Welcome to my creative corner of the internet! 🌷
 
 This is my personal portfolio, where I bring together my interests in **frontend development, graphic design, and creative experimentation**. I love turning ideas into visually appealing digital experiences and exploring different ways to make the web more engaging.
 
-🌐 **Live Website:** [Nida Kamil — Creative Portfolio](https://nidakamil14.github.io/nida-kamil-portfolio/)
+🌐 **Live Website:** [Nida Kamil — Creative Portfolio](https://nidakamil14.github.io/portfolio--nida-kamil/)
 
 ## 🌸 What's Inside?
 
@@ -32,7 +32,7 @@ I'm an IT student interested in frontend development and graphic design. I enjoy
 ## 📬 Connect With Me
 
 - **GitHub:** [@NidaKamil14](https://github.com/NidaKamil14)
-- **Portfolio:** [Visit Website](https://nidakamil14.github.io/nida-kamil-portfolio/)
+- **Portfolio:** [Visit me here](https://nidakamil14.github.io/portfolio--nida-kamil/)
 
 ---
 
